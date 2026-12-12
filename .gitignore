@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.tmp
+*.log
+.cache/
+*.sqlite
+*.sqlite-journal

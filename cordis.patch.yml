@@ -1,0 +1,6 @@
+- insert:
+    - id: session-observer
+      name: '@JSH-BITSAE/session-observer'
+      config:
+        # 改这个数字可以让 loader 重载本行（Host 重新 import、Client 重新取 bundle）
+        rev: 1
