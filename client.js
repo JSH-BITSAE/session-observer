@@ -14,7 +14,7 @@
  */
 
 window.__ModuleLoader__.load({
-  id: '@local/session-observer',
+  id: '@JSH-BITSAE/session-observer',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -1291,7 +1291,7 @@ window.__ModuleLoader__.load({
       ctx.effect(() => {
         if (typeof document === 'undefined') return () => {}
         const style = document.createElement('style')
-        style.dataset.plugin = '@local/session-observer'
+        style.dataset.plugin = '@JSH-BITSAE/session-observer'
         style.textContent = CSS
         document.head.appendChild(style)
         return () => {
