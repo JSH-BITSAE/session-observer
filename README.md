@@ -140,6 +140,8 @@ dsh plugin --profile web add "github:JSH-BITSAE/session-observer"
 
 装完在 Plugins 页确认已启用。（会话页签会出现「观察」。）
 
+> 请在 Plugins 页把本包作为 **bundle** 启用。不要手工往 profile 的 `cordis.patch.yml` 里插 `insert` 行加载它：那样官方插件页的开关会和实际加载状态不一致（插件显示「关闭」但仍在运行），DSH 0.3.0 起尤其明显。
+
 **本地开发**：克隆本仓库后安装本地目录：
 
 ```bash

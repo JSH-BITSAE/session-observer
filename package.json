@@ -1,6 +1,6 @@
 {
   "name": "@JSH-BITSAE/session-observer",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "会话观察员：只读当前会话日志的独立状态页签（在干什么 / 进度 / 计划 / 风险），用默认模型做状态播报与提问，不打断主会话。",
   "type": "module",
   "main": "./index.js",
